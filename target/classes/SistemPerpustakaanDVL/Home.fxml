@@ -1,0 +1,357 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="832.0" minWidth="1280.0" prefHeight="400.0" prefWidth="600.0" style="-fx-background-color: linear-gradient(to bottom, #BF8C4D, #E8C18E, #F2E0CC);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SistemPerpustakaanDVL.controller.HomeController">
+   <children>
+      <VBox layoutX="22.0" layoutY="16.0" minHeight="799.0" minWidth="256.0" prefHeight="768.0" prefWidth="100.0" style="-fx-background-color: FFE7C6; -fx-background-radius: 15;">
+         <children>
+            <ImageView fitHeight="170.0" fitWidth="172.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/DasaVlib-removebg-preview.png" />
+               </image>
+               <VBox.margin>
+                  <Insets left="43.0" />
+               </VBox.margin>
+            </ImageView>
+            <Button fx:id="Beranda" mnemonicParsing="false" prefWidth="180.0" style="-fx-background-color: #FFD396; -fx-font-family: 'Poppins';" text="Beranda">
+               <VBox.margin>
+                  <Insets left="40.0" top="20.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Comic Sans MS Bold" size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="Buku" mnemonicParsing="false" onAction="#handleBukuButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Buku-buku">
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Comic Sans MS Bold" size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="Riwayat" layoutX="50.0" layoutY="390.0" mnemonicParsing="false" onAction="#handleRiwayatButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Riwayat">
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="Comic Sans MS Bold" size="17.0" />
+               </font>
+            </Button>
+            <Button fx:id="Registrasi" layoutX="50.0" layoutY="465.0" mnemonicParsing="false" onAction="#handleRegistrasiButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Registrasi">
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="Comic Sans MS Bold" size="18.0" />
+               </font>
+            </Button>
+            <Button fx:id="Anggota" layoutX="50.0" layoutY="520.0" mnemonicParsing="false" onAction="#handleAnggotaClick" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Anggota">
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+            <ImageView fitHeight="34.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+               <VBox.margin>
+                  <Insets left="112.0" top="130.0" />
+               </VBox.margin>
+               <image>
+                  <Image url="@Images/IconProfile-removebg-preview.png" />
+               </image>
+            </ImageView>
+            <Button fx:id="Profile" mnemonicParsing="false" onAction="#handleProfileButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Profile">
+               <VBox.margin>
+                  <Insets left="40.0" top="20.0" />
+               </VBox.margin>
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Button>
+         </children>
+      </VBox>
+      <HBox layoutX="317.0" layoutY="16.0" minHeight="238.0" minWidth="949.0" prefHeight="100.0" prefWidth="949.0" style="-fx-background-color: FFE7C6; -fx-background-radius: 15;">
+         <children>
+            <ImageView fitHeight="359.0" fitWidth="458.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Book-removebg-preview.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-123.0" top="6.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: 'Poppins';" text="Welcome to Dasa V-Lib">
+               <font>
+                  <Font name="SansSerif Bold" size="18.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="60.0" top="50.0" />
+               </HBox.margin>
+            </Text>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: 'Poppins';" text="The library serves as a welcoming home for knowledge">
+               <font>
+                  <Font name="SansSerif Regular" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-267.0" top="105.0" />
+               </HBox.margin>
+            </Text>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: 'Poppins';" text="seekers and avid readers alike">
+               <font>
+                  <Font name="SansSerif Regular" size="14.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-264.0" top="140.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="295.0" fitWidth="531.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Book2-removebg-preview.png" />
+               </image>
+               <HBox.margin>
+                  <Insets left="15.0" top="-15.0" />
+               </HBox.margin>
+            </ImageView>
+         </children>
+      </HBox>
+      <HBox layoutX="317.0" layoutY="283.0" minHeight="462.0" minWidth="949.0" prefHeight="535.0" prefWidth="949.0" style="-fx-background-color: FFDDAD; -fx-background-radius: 15;">
+         <children>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: 'Poppins';" text="Science">
+               <font>
+                  <Font name="SansSerif Bold" size="19.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="65.0" top="30.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="109.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true" style="-fx-background-radius: 15;">
+               <image>
+                  <Image url="@Images/Engineering.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-71.0" top="75.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Engineering">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-109.0" top="190.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Books covering engineering...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-70.0" top="210.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="109.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Computer.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="100.0" top="77.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Resources related to programming...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-110.0" top="210.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Computer &amp; Technology">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-164.0" top="192.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Mathematics">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="100.0" top="192.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Books that cover mathematical...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-75.0" top="210.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Math.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-145.0" top="77.0" />
+               </HBox.margin>
+            </ImageView>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Puzzle.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="120.0" top="77.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Sociology">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-110.0" top="192.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Books that explore human...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-56.0" top="210.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Novel.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="-826.0" top="297.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" text="Novel">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-110.0" top="415.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="A long, fictional narrative that...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-33.0" top="435.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <HBox.margin>
+                  <Insets left="93.0" top="297.0" />
+               </HBox.margin>
+               <image>
+                  <Image url="@Images/Fantasy.jpeg" />
+               </image>
+            </ImageView>
+            <Text strokeType="OUTSIDE" strokeWidth="0.0" style="-fx-font-family: 'Poppins';" text="Fiction">
+               <font>
+                  <Font name="SansSerif Bold" size="19.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-343.0" top="250.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="A brief fictional narrative that...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="170.0" top="435.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Images/Thriller.jpeg" />
+               </image>
+               <HBox.margin>
+                  <Insets left="103.0" top="297.0" />
+               </HBox.margin>
+            </ImageView>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Thriller">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-111.0" top="415.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Fast-paced stories filled with...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-38.0" top="435.0" />
+               </HBox.margin>
+            </Text>
+            <ImageView fitHeight="110.0" fitWidth="110.0" pickOnBounds="true" preserveRatio="true">
+               <HBox.margin>
+                  <Insets left="96.0" top="297.0" />
+               </HBox.margin>
+               <image>
+                  <Image url="@Images/Mystery.jpeg" />
+               </image>
+            </ImageView>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Mystery">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-110.0" top="415.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Stories that revolve around...">
+               <font>
+                  <Font name="SansSerif Regular" size="10.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-47.0" top="435.0" />
+               </HBox.margin>
+            </Text>
+            <Text fontSmoothingType="LCD" strokeType="OUTSIDE" strokeWidth="0.0" text="Fantasy">
+               <font>
+                  <Font name="SansSerif Regular" size="13.0" />
+               </font>
+               <HBox.margin>
+                  <Insets left="-599.0" top="415.0" />
+               </HBox.margin>
+            </Text>
+         </children></HBox>
+   </children>
+</AnchorPane>

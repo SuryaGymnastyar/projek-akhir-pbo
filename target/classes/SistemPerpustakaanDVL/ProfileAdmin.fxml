@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="832.0" minWidth="1280.0" prefHeight="832.0" prefWidth="1280.0" style="-fx-background-color: linear-gradient(to bottom, #BF8C4D, #E8C18E, #F2E0CC);" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="SistemPerpustakaanDVL.controller.ProfileAdminController">
+    <children>
+        <VBox layoutX="22.0" layoutY="16.0" minHeight="799.0" minWidth="256.0" prefHeight="768.0" prefWidth="100.0" style="-fx-background-color: FFE7C6; -fx-background-radius: 15;">
+            <children>
+                <ImageView fitHeight="170.0" fitWidth="172.0" pickOnBounds="true" preserveRatio="true">
+                    <image>
+                        <Image url="@Images/DasaVlib-removebg-preview.png" />
+                    </image>
+                    <VBox.margin>
+                        <Insets left="43.0" />
+                    </VBox.margin>
+                </ImageView>
+                <Button fx:id="Beranda" mnemonicParsing="false" onAction="#handleBerandaButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Beranda">
+                    <VBox.margin>
+                        <Insets left="40.0" top="20.0" />
+                    </VBox.margin>
+                    <padding>
+                        <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="Comic Sans MS Bold" size="18.0" />
+                    </font>
+                </Button>
+                <Button fx:id="Buku" mnemonicParsing="false" onAction="#handleBukuButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Buku-buku">
+                    <VBox.margin>
+                        <Insets left="40.0" top="30.0" />
+                    </VBox.margin>
+                    <padding>
+                        <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+                    </padding>
+                    <font>
+                        <Font name="Comic Sans MS Bold" size="18.0" />
+                    </font>
+                </Button>
+                <Button fx:id="Riwayat" layoutX="50.0" layoutY="390.0" mnemonicParsing="false" onAction="#handleRiwayatButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'poppins';" text="Riwayat">
+                    <padding>
+                        <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+                    </padding>
+                    <VBox.margin>
+                        <Insets left="40.0" top="30.0" />
+                    </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+                </Button>
+            <Button fx:id="Registrasi" layoutX="50.0" layoutY="425.0" mnemonicParsing="false" onAction="#handleRegistrasiButton" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Registrasi">
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Comic Sans MS Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+            </Button>
+            <Button fx:id="Anggota" layoutX="50.0" layoutY="500.0" mnemonicParsing="false" onAction="#handleAnggotaClick" prefWidth="180.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'Poppins';" text="Anggota">
+               <padding>
+                  <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+               </padding>
+               <font>
+                  <Font name="Comic Sans MS" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="40.0" top="30.0" />
+               </VBox.margin>
+            </Button>
+                <ImageView fitHeight="34.0" fitWidth="34.0" pickOnBounds="true" preserveRatio="true">
+                    <VBox.margin>
+                        <Insets left="112.0" top="130.0" />
+                    </VBox.margin>
+                    <image>
+                        <Image url="@Images/IconProfile-removebg-preview.png" />
+                    </image>
+                </ImageView>
+                <Button fx:id="Profile" mnemonicParsing="false" onAction="#handleProfileButton" prefWidth="180.0" style="-fx-background-color: #FFD396; -fx-font-family: 'Poppins';" text="Profile">
+                    <VBox.margin>
+                        <Insets left="40.0" top="20.0" />
+                    </VBox.margin>
+                    <padding>
+                        <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+                    </padding>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+                </Button>
+            </children>
+        </VBox>
+      <Label layoutX="317.0" layoutY="15.0" prefHeight="77.0" prefWidth="306.0" style="-fx-font-family: 'poppins';" text="Profile User">
+         <font>
+            <Font name="Comic Sans MS Bold" size="48.0" />
+         </font>
+      </Label>
+      <VBox fx:id="VboxProfileAdmin" layoutX="317.0" layoutY="104.0" prefHeight="665.0" prefWidth="936.0" style="-fx-background-color: #FFD396; -fx-background-radius: 15;">
+         <children>
+            <Label style="-fx-font-family: 'poppins';" text="Username">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="36.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="40.0" top="50.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="Username" contentDisplay="CENTER" prefHeight="43.0" prefWidth="319.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'poppins'; -fx-background-radius: 40; -fx-alignment: center;" text="surya001">
+               <VBox.margin>
+                  <Insets left="500.0" top="-40.0" />
+               </VBox.margin>
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+            </Label>
+            <Label layoutX="60.0" layoutY="60.0" style="-fx-font-family: 'poppins';" text="Nama">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="36.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="50.0" top="110.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="Name" layoutX="390.0" layoutY="143.0" prefHeight="43.0" prefWidth="324.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'poppins'; -fx-background-radius: 20; -fx-alignment: center;" text="surya">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="502.0" top="-40.0" />
+               </VBox.margin>
+            </Label>
+            <Label layoutX="60.0" layoutY="163.0" style="-fx-font-family: 'poppins';" text="Email">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="36.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="50.0" top="120.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="Email" layoutX="10.0" layoutY="273.0" prefHeight="43.0" prefWidth="332.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'poppins'; -fx-background-radius: 20; -fx-alignment: center;" text="pustakawan1@dvl.com">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="502.0" top="-50.0" />
+               </VBox.margin>
+            </Label>
+            <Label layoutX="60.0" layoutY="266.0" style="-fx-font-family: 'poppins';" text="Role">
+               <font>
+                  <Font name="Comic Sans MS Bold" size="36.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="50.0" top="120.0" />
+               </VBox.margin>
+            </Label>
+            <Label fx:id="Role" layoutX="10.0" layoutY="403.0" prefHeight="43.0" prefWidth="340.0" style="-fx-background-color: FFE7C6; -fx-font-family: 'poppins'; -fx-background-radius: 20; -fx-alignment: center;" text="Pustakawan">
+               <font>
+                  <Font name="System Bold" size="18.0" />
+               </font>
+               <VBox.margin>
+                  <Insets left="502.0" top="-50.0" />
+               </VBox.margin>
+            </Label>
+         </children>
+      </VBox>
+      <Line endX="1253.0" endY="260.0" opacity="0.25" startX="317.0" startY="260.0" />
+      <Line endX="1252.0" endY="443.5" opacity="0.25" startX="317.0" startY="443.5" />
+      <Line endX="1250.0" endY="617.0" opacity="0.25" startX="317.0" startY="617.0" />
+      <Button fx:id="Keluar" layoutX="1142.0" layoutY="31.0" mnemonicParsing="false" onAction="#handleKeluarButton" prefHeight="45.0" prefWidth="109.0" style="-fx-background-color: red; -fx-font-family: 'Poppins'; -fx-background-radius: 15;" text="Keluar" textFill="WHITE">
+         <padding>
+            <Insets bottom="10.0" left="8.0" right="8.0" top="10.0" />
+         </padding>
+         <font>
+            <Font name="System Bold" size="18.0" />
+         </font>
+      </Button>
+        </children>
+</AnchorPane>
